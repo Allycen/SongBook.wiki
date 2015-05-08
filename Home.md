@@ -2,4 +2,4 @@ Welcome to the SongBook wiki!
 
 ## How to find where lib file stores
 
-`sudo find . -name "*.dtx" | grep song`
+/usr/local/texlive/2014/texmf-dist/tex/latex/songs/
