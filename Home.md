@@ -1,5 +1,3 @@
-Welcome to the SongBook wiki!
-
 ## Dependencies
 
 File: **songs.sty**
