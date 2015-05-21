@@ -7,7 +7,7 @@ Path: `/usr/local/texlive/2014/texmf-dist/tex/latex/songs/`
 
 File: **songidx**
 
-Path: `/usr/local/bin/
+Path: `/usr/local/bin/`
 
 _Dependencies can be placed in dir of project_!
 
