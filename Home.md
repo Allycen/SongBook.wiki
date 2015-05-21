@@ -1,5 +1,18 @@
 Welcome to the SongBook wiki!
 
-## How to find where lib file stores
+## Dependencies
 
-/usr/local/texlive/2014/texmf-dist/tex/latex/songs/
+File: **songs.sty**
+
+Path: `/usr/local/texlive/2014/texmf-dist/tex/latex/songs/`
+
+
+File: **songidx**
+
+Path: `/usr/local/bin/songidx`
+
+_Dependencies can be placed in dir of project_!
+
+## How to run
+run shell script
+ `sh build.sh`
